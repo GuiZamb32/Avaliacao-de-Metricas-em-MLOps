@@ -1,0 +1,48 @@
+Prof. MSc. Hugo Menezes Barra
+Unidade Curricular: Engenharia de Dados e MLOPs
+
+
+Trabalho Prático
+Na Indústria 4.0, a digitalização de plantas fabris gera volumes maciços de dados
+de sensores em tempo real. Modelos de Machine Learning são empregados para
+tomar decisões autônomas e críticas, como detectar falhas em braços robóticos
+através de sensores de vibração ou identificar defeitos estruturais em esteiras de
+alta velocidade antes do processo de embalagem. Um dos maiores desafios
+enfrentados pelo Engenheiro de Dados e MLOps é o forte desbalanceamento de
+classes: falhas graves ou defeitos raros representam frequentemente cerca de
+0,5% do total de dados operacionais.
+
+
+Nesses cenários, métricas genéricas como a Acurácia tornam-se "armadilhas
+perigosas", mascarando modelos ineficientes que podem gerar prejuízos
+milionários em paradas não planejadas de linha ou acidentes operacionais.
+
+    Para esse projeto, realize as seguintes etapas:
+    • Configure um ambiente profissional de MLOps e Engenharia de Dados no
+    VSCode.
+    •  Crie um pipeline reprodutível de dados sintéticos de sensores industriais
+    desbalanceados (99,5% Operacional vs. 0,5% Falha).
+    •  Aplique o isolamento dos dados de teste antes de qualquer etapa de préprocessamento (prevenção de Data Leakage).
+    •  Implemente, analise e compare matematicamente as métricas de
+    classificação: Acurácia vs. Matriz de Confusão (TP, TN, FP, FN), Precisão,
+    Recall, Família Fβ-Score (F1 , F2 , F0.5 ) e Curva AUC-ROC.
+    •  Desenvolva uma rotina de Ajuste Dinâmico do Threshold de Decisão
+    simulando cenários operacionais e financeiros reais de uma planta fabril.
+    Relatório Técnico em PDF e Entrega no AVA
+
+
+Para consolidar os resultados da engenharia de dados e do ajuste de modelo, cada aluno deverá:
+1. Gerar um Relatório Executivo em PDF (via script Python ou Jupyter) contendo:
+    •  Arquitetura da Solução: Explicação de como o isolamento de dados
+    preveniu o Data Leakage.
+    •  Quadro Comparativo de Métricas: Tabela com Acurácia, Matriz de
+    Confusão, Precisão, Recall, $F_1$, $F_2$, $F_{0.5}$ e AUC-ROC.
+    •  Análise Financeira do Threshold: Gráfico do Custo Total vs.
+    Threshold de Decisão, destacando o ponto de menor custo e a
+    economia gerada em reais em relação ao threshold padrão ($0,5$).
+    •  Recomendações MLOps: Plano simples de como o modelo deve ser
+    monitorado em produção.
+
+2. Entrega no AVA:
+    •  Submeter o Relatório em PDF.
+    •  Anexar o link do repositório Git contendo o código-fonte modular (.py), o arquivo requirements.txt e o arquivo README.md explicativo. 
